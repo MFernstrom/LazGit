@@ -1,4 +1,4 @@
-object LazGitIntegrationForm: TLazGitIntegrationForm
+object GitIDEWindow: TLazGitIntegrationForm
   Left = 873
   Height = 240
   Top = 420
